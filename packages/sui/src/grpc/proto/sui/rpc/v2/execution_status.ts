@@ -399,7 +399,7 @@ export enum ExecutionError_ExecutionErrorKind {
 	 */
 	NON_EXCLUSIVE_WRITE_INPUT_OBJECT_MODIFIED = 42,
 	/**
-	 * The consensus commit timestamp is outside the transaction's validity window.
+	 * The consensus commit timestamp is after the transaction's max_timestamp.
 	 *
 	 * @generated from protobuf enum value: TRANSACTION_EXPIRED = 43;
 	 */
